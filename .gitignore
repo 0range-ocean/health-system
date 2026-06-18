@@ -1,0 +1,12 @@
+# 依赖包
+node_modules/
+# IDE编辑器文件
+.idea/
+# 备份、压缩文件
+*.zip
+*.sql
+# 编译产物
+dist/
+build/
+# 日志
+*.log
